@@ -1,0 +1,7 @@
+sentence-transformers
+dotenv
+huggingface_hub
+langchain 
+langchain-community
+faiss-cpu
+pdfplumber
